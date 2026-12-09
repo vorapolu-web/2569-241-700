@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>สร้างบัญชี</title>
+</head>
+<body>
+
+  <div>
+    <h1>สร้างบัญชี</h1>
+    <p>ยินดีต้อนรับ!</p>
+    <p>
+      สร้างบัญชี Longchamp เพื่อรับการบริการแบบส่วนตัวและซื้อสินค้าได้สะดวกยิ่งขึ้น คุณจะสามารถสร้างรายการสินค้าที่ชอบ และติดตามคำสั่งซื้อของคุณได้อย่างง่ายดาย
+    </p>
+  </div>
+
+  <form action="#" method="post">
+    <h2>ข้อมูลการเข้าสู่ระบบ</h2>
+
+    <div>
+      <label for="email">อีเมล *</label><br>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="password">รหัสผ่าน *</label><br>
+      <input type="password" id="password" name="password" minlength="8" required
+            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}">
+      <ul>
+        <li>ต้องมีอักขระอย่างน้อย 8 ตัว รวมทั้งตัวเลข ตัวพิมพ์ใหญ่ และตัวพิมพ์เล็ก</li>
+        <li>ใช้ตัวพิมพ์เล็ก ตัวพิมพ์ใหญ่ และตัวเลข</li>
+      </ul>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="confirm_password">ยืนยันรหัสผ่าน *</label><br>
+      <input type="password" id="confirm_password" name="confirm_password" required>
+    </div>
+
+    <hr>
+
+    <h2>ข้อมูลส่วนบุคคล</h2>
+
+    <div>
+      <label for="first_name">ชื่อ *</label><br>
+      <input type="text" id="first_name" name="first_name" required>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="last_name">นามสกุล *</label><br>
+      <input type="text" id="last_name" name="last_name" required>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="gender">เพศ (ไม่บังคับ)</label><br>
+      <select id="gender" name="gender">
+        <option value="">เลือก...</option>
+        <option value="female">หญิง</option>
+        <option value="male">ชาย</option>
+      </select>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="birthdate">วันเกิด (ไม่บังคับ)</label><br>
+      <input type="date" id="birthdate" name="birthdate"
+            min="1906-01-01">
+    </div>
+
+    <br>
+
+    <div>
+      <label for="phone">เบอร์โทรศัพท์ *</label><br>
+      <input type="tel" id="phone" name="phone" required>
+    </div>
+
+    <hr>
+
+    <div>
+      <input type="checkbox" id="privacy" name="privacy" required>
+      <label for="privacy">ฉันได้อ่านและยอมรับ<a href="#">นโยบายความเป็นส่วนตัว</a> *</label>
+    </div>
+
+    <br>
+
+    <div>
+      <input type="checkbox" id="newsletter" name="newsletter">
+      <label for="newsletter">สมัครรับจดหมายข่าวเพื่อรับข่าวสาร โปรโมชัน และกิจกรรม</label>
+    </div>
+
+    <br>
+
+    <div>
+      <button type="reset">ยกเลิก</button>
+      <button type="submit">สร้างบัญชี</button>
+    </div>
+  </form>
+
+</body>
+</html>
