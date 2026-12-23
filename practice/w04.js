@@ -92,7 +92,7 @@ for (let n = 1; n <= 12; n++) {
 let evenCount = 0
 for (let n = 1; n <= 20; n++) {
   if (n % 2 === 0) {
-evenCount++
+ evenCount++
 }
 }
 console.log('เลขคู่ 1-20 มี', evenCount, 'ตัว')
